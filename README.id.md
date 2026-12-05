@@ -111,4 +111,4 @@ Dirilis di bawah [Lisensi MIT](LICENSE).
 ## Penulis
 
 **Rizky Eka Haryadi**  
-[GitHub](https://github.com/Rizky28eka) · [LinkedIn](https://www.linkedin.com/in/rizky28eka/) · [Portofolio](https://heyeka.vercel.app/projects/everything-task)
+[GitHub](https://github.com/Rizky28eka) · [LinkedIn](https://www.linkedin.com/in/rizky28eka/) · [Portofolio](https://heyeka.io/projects/everything-task)
